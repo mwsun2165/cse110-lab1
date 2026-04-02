@@ -42,6 +42,7 @@ Here is a list of fruits, unordered because I want to avoid comparing apples and
 - Strawberries
 - Oranges
 - Tomatoes
+
 Next, an ordered list ranking days of the week.
 1. Saturday
 2. Friday
